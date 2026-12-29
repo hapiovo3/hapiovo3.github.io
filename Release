@@ -9,8 +9,8 @@ Description: F
 Support: https://hapiovo3.github.io/
 Icon: https://hapiovo3.github.io/CydiaIcon.png
 MD5Sum:
- 6f6a69b472f4c1df4a869e409498523a  14674 Packages
- 7d75cc99f353a329e7e158c86a31eb19  6605 Packages.gz
+ d62d949738ce27b132825c9de269d687  13848 Packages
+ b8f78d1fdc32b303ff353bcf4c2baa86  6277 Packages.gz
 SHA256:
- 50ee88664c7997e28a875c2fa536a42b99e9bf1fde9e3f4da745e492a38441f5  14674 Packages
- 596cb21312a5e67a3e0b4f5fb072321f2901d3338a2c4b84881de6d38deffa87  6605 Packages.gz
+ 9a15e5ca0eacc0d403dc57a830c3cf32a268ec99ca499a63eb55a3aeac449f59  13848 Packages
+ 7c3c594d4cbf19ddaaedc0cc52644ec59a4359a61f47839265ab4d3c046a5a07  6277 Packages.gz
